@@ -1,12 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { LoginComponent } from './login/login.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [LoginComponent], // Importa o LoginComponent
+  template: `<app-login></app-login>`, // Renderiza o Login diretamente
+  styleUrls: ['./app.component.css']
 })
-export class AppComponent {
-  title = 'rcmArmacoes';
-}
+export class AppComponent {}
